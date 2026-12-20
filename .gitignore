@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.env*
+*.log
+*.jsonl
+copies.json
+config.toml
+AGENTS.md
+astra-backups/
+*.bak
+*.pem
+*.key

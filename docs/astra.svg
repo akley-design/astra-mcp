@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 342" width="1260" height="342" role="img" aria-label="Astra MCP — Local context tools for Codex">
+<defs>
+ <linearGradient id="night" x2="1" y2=".25"><stop stop-color="#080e21"/><stop offset="1" stop-color="#172344"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#39dac6" stop-opacity=".32"/><stop offset="1" stop-color="#4534db" stop-opacity="0"/></radialGradient>
+ <linearGradient id="beam" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".54" stop-color="#82ffe1"/><stop offset="1" stop-color="#7085ff"/></linearGradient>
+ <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#96c4ee" opacity=".24"/></pattern>
+</defs>
+<rect width="1260" height="342" rx="22" fill="url(#night)"/>
+<rect width="1260" height="342" rx="22" fill="url(#grid)"/>
+<circle cx="969" cy="176" r="288" fill="url(#glow)"/>
+<g transform="translate(969 171)">
+ <g fill="none" stroke="#8c9df5" opacity=".6"><ellipse rx="247" ry="67" transform="rotate(-23)"/><ellipse rx="209" ry="78" transform="rotate(23)"/><circle r="137" stroke-dasharray="3 8"/></g>
+ <circle cx="196" cy="-108" r="6" fill="#92ffdd"/><circle cx="-166" cy="-93" r="4" fill="#acafff"/>
+ <path fill="url(#beam)" d="M0 -132 C12 -29 24 -15 132 0 C24 15 12 29 0 132 C-12 29 -24 15 -132 0 C-24 -15 -12 -29 0 -132Z"/>
+ <path fill="#101d39" d="M0 -40 Q4 -4 40 0 Q4 4 0 40 Q-4 4 -40 0 Q-4 -4 0 -40"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" x="72">
+ <text x="74" y="77" font-family="monospace" font-size="17" letter-spacing="4" fill="#87fce1">CODEX  /  LOCAL TOOLS</text>
+ <text x="65" y="194" font-size="112" letter-spacing="-5" font-weight="700" fill="#f4f8ff">Astra <tspan fill="#8affe1" font-weight="400">MCP</tspan></text>
+ <text x="74" y="262" font-size="28" fill="#c2cde8">Focused reads. Smaller diffs. Shorter logs.</text>
+</g></svg>
