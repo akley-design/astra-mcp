@@ -22,6 +22,7 @@ if not CLI:
     if location:
         CLI = str(Path(location) / "app/resources/codex.exe")
 CAPCUT = "CapCut@CapCut"
+TERRA = "gpt-6.1-terra"
 
 
 INDEX = Path(__file__).resolve().with_name("copies.json")
@@ -131,6 +132,9 @@ def main():
     parser.add_argument("--compare", action="store_true")
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--pick", action="store_true")
+    parser.add_argument(
+        "--terra", action="store_true", help="Use GPT-6.1 Terra for this session"
+    )
     opt = parser.parse_args()
     if not CLI:
         raise FileNotFoundError("Codex CLI missing")
@@ -140,7 +144,7 @@ def main():
         selected = askdirectory(
             initialdir=INDEX.parent.parent,
             mustexist=True,
-            title="Astra — выбери проект",
+            title=("GPT-6.1 Terra" if opt.terra else "Astra") + " — выбери проект",
         )
         if not selected:
             return
@@ -151,12 +155,11 @@ def main():
         INDEX.write_text(json.dumps(copies))
         print("Verified:", len(copies))
         return
-    args = options(opt.full)
+    model = ["-m", TERRA] if opt.terra else []
+    args = model + options(opt.full)
     if opt.compare:
-        print(
-            "Global configuration"
-        )
-        before = measure([])
+        print("Global configuration", TERRA if opt.terra else "")
+        before = measure(model)
         print("Optional launcher")
         after = measure(args)
         print("Removed:", sorted(before - after)[:15])

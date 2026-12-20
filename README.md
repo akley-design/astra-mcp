@@ -31,6 +31,10 @@ codex mcp get astra
 
 Start a new Codex session in the project you want to inspect. The server uses its process working directory. Opening a whole drive or your home directory is intentionally unsupported. To unregister, run `codex mcp remove astra`.
 
+### GPT-6.1 Terra
+
+After setup, double-click **Terra.cmd** and choose a project, or run `python -I astra.py --terra "C:\path\to\project"`. This selects `gpt-6.1-terra` for one session and inherits your reasoning effort. The launcher requests concise answers and disables CapCut for that session. Add `--full` for detailed answers and global plugins. The same five MCP tools and any installed Astra skills are shared across models.
+
 ## Five tools
 
 | Tool | Best for | Example arguments |
